@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farnaz Gholami - Portfolio</title>
+    
+    <!-- Student: Farnaz Gholami, Student #: A01416717, Term Project -->
+    
+    <!-- Font Awesome icons for social media and navigation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <!-- jQuery library for interactive features -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    
+    <!-- Plugin 1: Particles.js for animated background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    
+    <!-- Plugin 2: CountUp.js for number animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/countup.js/2.3.2/countUp.umd.js"></script>
+    
+    <!-- Plugin 3: AOS for scroll animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Plugin 4: jQuery Validate for form validation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+    
+    <link rel="stylesheet" href="CSS/reset.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    
+    <!-- Animated particles background -->
+    <div id="particles-js"></div>
+
+    <header class="site-header">
+        <!-- Container keeps content centered and within our grid system -->
+        <div class="container">
+            <!-- Wrapper arranges the logo and menu side by side -->
+            <div class="site-header__wrapper">
+
+                <!-- Website logo section -->
+                <div class="site-header__logo">
+                    <h1>Portfolio</h1>
+                </div>
+
+                <!-- Mobile hamburger menu button -->
+                <!-- This only shows on mobile devices -->
+                <div class="site-header__menu-icon">
+                    <!-- The clickable hamburger button -->
+                    <a href="#" class="js-menu-toggle" aria-label="Toggle menu">
+                        <!-- Three lines that make the hamburger icon -->
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </a>
+                </div>
+
+                <!-- Main navigation menu -->
+                <!-- This menu works on both mobile and desktop -->
+                <nav class="site-header__menu js-menu" data-open="0" aria-label="Primary">
+                     <!-- Navigation list -->
+                    <ul>
+                        <!-- Home page link - aria-current="page" shows this is the current page -->
+                        <li><a href="index.html#hero" aria-current="page">HOME</a></li>
+                        <!-- Portfolio page link -->
+                        <li><a href="portfolio.html">PORTFOLIO</a></li>
+                        <!-- Contact page link -->
+                        <li><a href="contact.html">CONTACT ME</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Carousel -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <!-- Hero Carousel -->
+            <div id="hero-carousel" class="hero-carousel">
+                <!-- Main image container -->
+                <div class="carousel-main">
+                    <!-- Picture element provides better image loading -->
+                    <picture>
+                        <!-- Source for modern browsers -->
+                       <source srcset="images/hero/hero-1.jpg" type="image/jpeg">
+                       <!-- Fallback image that changes with JavaScript -->
+                       <img id="hero-main-image" src="images/hero/hero-1.jpg" alt="Hero slide" />
+                    </picture>
+
+                </div>
+
+                <!-- Navigation controls for the carousel -->
+                <div class="carousel-nav">
+                    <!-- Button for slide 1 -->
+                    <picture>
+                        <source srcset="images/1.png" type="image/png">
+                        <img class="nav-icon" src="images/1.png" alt="Slide 1" />
+                    </picture>
+                    <!-- Button for slide 2 -->
+                    <picture>
+                        <source srcset="images/2.png" type="image/png">
+                        <img class="nav-icon" src="images/2.png" alt="Slide 2" />
+                    </picture>
+                    <!-- Button for slide 3 -->
+                    <picture>
+                        <source srcset="images/3.png" type="image/png">
+                        <img class="nav-icon" src="images/3.png" alt="Slide 3" />
+                    </picture>
+                    <!-- Play/pause button -->
+                    <picture>
+                        <source srcset="images/4.png" type="image/png">
+                        <img id="play-pause" src="images/4.png" alt="Play/Pause" />
+                    </picture>
+                </div>
+            </div>
+            
+            <!-- Main hero content - text and buttons over the background -->
+            <div class="hero-content">
+                <!-- Profile picture with floating animation -->
+                <div class="hero-avatar" data-aos="fade-up">
+                    <picture>
+                        <source srcset="images/avatars.png" type="image/png">
+                        <img src="images/avatars.png" alt="Farnaz Gholami" />
+                    </picture>
+                </div>
+
+                <!-- Greeting text with scroll animation -->
+                <p class="hero-greeting" data-aos="fade-up" data-aos-delay="100">Hello! I Am Farnaz Gholami</p>
+                <!-- Main title with scroll animation -->
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">New Media Design<br>&<br> Web Development student at BCIT</h1>
+                <!-- Subtitle with scroll animation -->
+                <h2 class="hero-subtitle" data-aos="fade-up" data-aos-delay="300">Passion for crafting beautiful, functional, and responsive digital experiences.</h2>
+                <!-- Description paragraph with scroll animation -->
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="400">From sleek UI designs to dynamic, mobile-friendly websites, I bring creativity and technical skills together to make ideas come alive.</p>
+                
+                <!-- Action buttons with scroll animation -->
+                <div data-aos="fade-up" data-aos-delay="500">
+                    <a href="portfolio.html" class="btn btn-primary">View Portfolio</a>
+                    <a href="contact.html" class="btn btn-ghost">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <!-- Section header with title and subtitle -->
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">I'm a Generalist</p>
+            </div>
+            
+            <!-- About content container -->
+            <div class="about-content">
+                <!-- Text about me with scroll animation -->
+                <div class="about-text" data-aos="fade-up" data-aos-delay="100">
+                    <p>I'm a designer and developer who loves blending creativity with technology.</p>
+                    <p>With a background in realistic art and a strong foundation in responsive web design, UI/UX, and front-end development, I create work that not only looks great but also feels intuitive to use.</p>
+                    <p>Studying at BCIT has allowed me to dive deep into modern web technologies, from HTML, CSS, and JavaScript to responsive design techniques like CSS Grid, Flexbox, and media queries. My projects often reflect my attention to detail, my love for clean layouts, and my drive to design for all devices and audiences.</p>
+                    <p>When I'm not designing or coding, you'll find me exploring creative projects, learning new tools, or drawing inspiration from everyday life. My goal? To keep building engaging, user-focused digital experiences that leave a lasting impression.</p>
+                </div>
+                
+                <!-- Skills Image Gallery -->
+                <div class="skills-gallery" data-aos="fade-left" data-aos-delay="200">
+                    <!-- Main large image display -->
+                    <div class="gallery-main">
+                        <picture>
+                            <source srcset="images/" type="-full.jpg">
+                            <!-- This image changes when thumbnails are clicked -->
+                            <img id="skills-main-image" src="1-full.jpg" alt="Design Skills" />
+                        </picture>
+                    </div>
+                    <!-- Thumbnail images container (filled by JavaScript) -->
+                    <div class="gallery-thumbnails" id="skills-thumbnails">
+                        <!-- Thumbnails will be generated by JavaScript -->
+                    </div>
+                </div>
+                
+                <!-- Skills grid showing my abilities -->
+                <div class="skills-grid">
+                    <!-- Design skills card -->
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                        <h3>Design</h3>
+                        <!-- List of design skills -->
+                        <ul class="skill-list">
+                            <li>UI/UX Design</li>
+                            <li>Adobe Illustrator</li>
+                            <li>Adobe Photoshop</li>
+                            <li>Adobe InDesign</li>
+                            <li>Figma</li>
+                            <li>Prototyping</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Development skills card -->
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                        <h3>Development</h3>
+                        <!-- List of coding skills -->
+                        <ul class="skill-list">
+                            <li>JavaScript</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                        <h3>Tools</h3>
+                        <ul class="skill-list">
+                            <li>Git/GitHub</li>
+                            <li>Photography</li>
+                            <li>Video Editing</li>
+                            <li>Project Management</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section - ONE ELEMENT requirement -->
+    <section class="call-to-action">
+        <div class="container">
+            <!-- call-to-action content with zoom animation -->
+            <div class="cta-content" data-aos="zoom-in">
+                <!-- Main call-to-action heading -->
+                <h2>Ready to Work Together?</h2>
+                <p>Let's create something amazing. Get in touch today!</p>
+                <p>Projects completed: <span class="counter" data-target="15">0</span>+</p>
+                <p>Happy clients: <span class="counter" data-target="8">0</span>+</p>
+                <!-- call-to-action button -->
+                <a href="contact.html" class="btn btn-primary">Start a Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <!-- Footer content container -->
+            <div class="footer-content">
+                <p>&copy; 2025 Farnaz Gholami. All rights reserved.</p>
+                   <!-- Footer navigation links -->
+                <div class="footer-nav">
+                    <a href="index.html">Home</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="JS/home.js"></script>
+</body>
+</html>

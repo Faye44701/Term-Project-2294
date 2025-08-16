@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Farnaz Gholami</title>
+    
+    <!-- Student: Farnaz Gholami, Student #: A01416717, Term Project -->
+    
+    <!-- Font Awesome icons for social media and contact methods -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <!-- jQuery library for interactive features -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    
+    <!-- Plugin 1: jQuery Validate for form validation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+    
+    <!-- Plugin 2: CountUp.js for number animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/countup.js/2.3.2/countUp.umd.js"></script>
+    
+    <!-- Plugin 3: AOS for scroll animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Plugin 4: Particles.js for animated background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    
+    <!-- Plugin 5: Slick Carousel (available for consistency) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    
+    <!-- Plugin 6: Lightbox (available for consistency) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+    
+    <link rel="stylesheet" href="CSS/reset.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    
+    <!-- Animated particles background -->
+    <div id="particles-js"></div>
+
+    <header class="site-header">
+        <!-- Container keeps content centered and within our grid system -->
+        <div class="container">
+            <!-- Wrapper arranges the logo and menu side by side -->
+            <div class="site-header__wrapper">
+
+                <!-- Website logo section -->
+                <div class="site-header__logo">
+
+                    <!-- The main site title/logo -->
+                    <h1>Portfolio</h1>
+                </div>
+
+                <!-- Mobile hamburger menu button -->
+                <!-- This only shows on mobile devices -->
+                <div class="site-header__menu-icon">
+                    <!-- The clickable hamburger button -->
+                    <a href="#" class="js-menu-toggle" aria-label="Toggle menu">
+                        <!-- Three lines that make the hamburger icon -->
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </a>
+                </div>
+
+                <!-- Main navigation menu -->
+                <!-- This menu works on both mobile and desktop -->
+                <nav class="site-header__menu js-menu" data-open="0" aria-label="Primary">
+                    <ul>
+                        <!-- Home page link -->
+                        <li><a href="index.html#hero">HOME</a></li>
+                        <!-- Portfolio page link -->
+                        <li><a href="portfolio.html">PORTFOLIO</a></li>
+                        <!-- Contact page link - aria-current="page" shows this is the current page -->
+                        <li><a href="contact.html" aria-current="page">CONTACT ME</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <!-- Section header with title and subtitle -->
+            <div class="section-header" data-aos="fade-up">
+                <h1 class="section-title">Get In Touch</h1>
+                <p class="section-subtitle">Let's Work Together</p>
+            </div>
+            
+            <!-- Main contact content area -->
+            <div class="contact-content">
+
+                <!-- Left side: Contact information and extras -->
+                <div class="contact-info" data-aos="fade-right">
+                    <!-- Welcome message -->
+                    <h3>Let's create something amazing</h3>
+                    <p>Have a project in mind? I'd love to hear about it. Send me a message and let's discuss how we can bring your ideas to life.</p>
+                    
+                    <!-- Contact details section -->
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>Email:</strong>
+                            <p>fgholami4@my.bcit.ca</p>
+                        </div>
+
+                        <!-- Phone contact -->
+                        <div class="contact-item">
+                            <strong>Phone:</strong>
+                            <p>+1 (778) 847 2544</p>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="contact-item">
+                            <strong>Location:</strong>
+                            <p>Vancouver, BC, Canada</p>
+                        </div>
+                    </div>
+
+                    <!-- Random Quote Generator -->
+                    <div class="quote-generator">
+                        <h4>Need Inspiration?</h4>
+                        <div id="quote-display">
+                            <!-- Default quote text -->
+                            <p id="quote-text">Click the button to get an inspiring quote!</p>
+                        </div>
+                        <button id="quote-btn" class="btn btn-ghost">Get Quote</button>
+                    </div>
+                    
+                    <!-- Contact Stats with CountUp -->
+                    <div class="contact-stats" data-aos="fade-up" data-aos-delay="200">
+                        <div class="stat-item">
+                            <!-- The number that will count up to 24 -->
+                            <span class="counter" data-target="24">0</span>
+                            <p>Hours Response Time</p>
+                        </div>
+                        <!-- Response time statistic -->
+                        <div class="stat-item">
+                            <!-- The number that will count up to 100 -->
+                            <span class="counter" data-target="100">0</span>%
+                            <p>Client Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contact-form" data-aos="fade-left">
+                    <!-- Name input field -->
+                    <div class="form-group">
+                        <!-- Label for accessibility -->
+                        <label for="name">Name *</label>
+                        <!-- Input field, required means it must be filled -->
+                        <input type="text" id="name" name="name" required>
+                        <!-- Error message container (hidden by default) -->
+                        <span class="error-message" id="name-error"></span>
+                    </div>
+                    
+                    <!-- Email input field -->
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject">
+                    </div>
+                    <!-- Message textarea field -->
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <!-- Textarea for longer text input -->
+                        <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+                        <span class="error-message" id="message-error"></span>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    
+                    <div id="form-status" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section - ONE ELEMENT requirement -->
+    <section class="call-to-action">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <!-- Main call-to-action heading -->
+                <h2>Ready to Start?</h2>
+                <!-- call-to-action description -->
+                <p>Don't hesitate to reach out. Let's make something great together!</p>
+                <p>Projects completed: <span class="counter" data-target="15">0</span>+</p>
+                <!-- call-to-action button to view portfolio -->
+                <a href="portfolio.html" class="btn btn-ghost">View My Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Farnaz Gholami. All rights reserved.</p>
+                <div class="footer-nav">
+                    <a href="index.html">Home</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="JS/contact.js"></script>
+</body>
+</html>

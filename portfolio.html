@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Farnaz Gholami</title>
+    
+    <!-- Student: Farnaz Gholami, Student #: A01416717, Term Project -->
+    
+    <!-- Font Awesome icons for arrows and social media -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <!-- jQuery library for interactive features -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    
+    <!-- Plugin 1: Slick Carousel for image slider -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    
+    <!-- Plugin 2: Lightbox for image popups -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+    
+    <!-- Plugin 3: jQuery Validate (loaded but used on contact page) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+    
+    <!-- Plugin 4: CountUp.js for number animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/countup.js/2.3.2/countUp.umd.js"></script>
+    
+    <!-- Plugin 5: AOS for scroll animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Plugin 6: Particles.js for animated background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    
+    <link rel="stylesheet" href="CSS/reset.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    
+    <!-- Animated particles background -->
+    <div id="particles-js"></div>
+
+    <header class="site-header">
+        <div class="container">
+            <!-- Wrapper arranges the logo and menu side by side -->
+            <div class="site-header__wrapper">
+                <!-- Website logo section -->
+                <div class="site-header__logo">
+                    <!-- The main site title/logo -->
+                    <h1>Portfolio</h1>
+                </div>
+
+                <!-- Mobile hamburger menu button -->
+                <!-- This only shows on mobile devices -->
+                <div class="site-header__menu-icon">
+                    <!-- The clickable hamburger button -->
+                    <a href="#" class="js-menu-toggle" aria-label="Toggle menu">
+                        <!-- Three lines that make the hamburger icon -->
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </a>
+                </div>
+                <nav class="site-header__menu js-menu" data-open="0" aria-label="Primary">
+                    <ul>
+                        <!-- Home page link -->
+                        <li><a href="index.html#hero">HOME</a></li>
+                        <!-- Portfolio page link - aria-current="page" shows this is the current page -->
+                        <li><a href="portfolio.html" aria-current="page">PORTFOLIO</a></li>
+                        <!-- Contact page link -->
+                        <li><a href="contact.html">CONTACT ME</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h2 data-aos="fade-up">My Work</h2>
+            <p class="sub" data-aos="fade-up" data-aos-delay="100">Selected projects, case studies, and creative experiments.</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Slider + Gallery Section -->
+    <section class="portfolio-slider-section">
+        <div class="container">
+
+            <div class="portfolio-carousel" data-aos="fade-up" data-aos-delay="200">
+                <!-- Web Development Work -->
+                <div class="carousel-cell">
+                    <div class="work-card">
+                        <figure class="work-thumb">
+                            <picture>
+                               <source srcset="images/Calculator.png" type="image/png">
+                               <img src="images/Calculator.png" alt="Calculator project">
+                            </picture>
+                            <figcaption>Web Development</figcaption>
+                        </figure>
+                        <h3>Web Development</h3>
+                        <p>Interactive applications and dynamic websites</p>
+                    </div>
+                </div>
+
+                <!-- UI/UX Design Work -->
+                <div class="carousel-cell">
+                    <div class="work-card">
+                        <figure class="work-thumb">
+                            <picture>
+                                <source srcset="images/UIUX.png" type="image/png">
+                                <img src="images/UIUX.png" alt="UI/UX design project">
+                            </picture>
+                            <figcaption>UI/UX Design</figcaption>
+                        </figure>
+                        <h3>UI/UX Design</h3>
+                        <p>User-centered design and prototyping</p>
+                    </div>
+                </div>
+
+                <!-- Illustration Work -->
+                <div class="carousel-cell">
+                    <div class="work-card">
+                        <figure class="work-thumb">
+                            <picture>
+                                <source srcset="images/Illustrator.png" type="image/png">
+                                <img src="images/Illustrator.png" alt="Illustration project">
+                            </picture>
+                            <figcaption>Digital Art</figcaption>
+                        </figure>
+                        <h3>Digital Illustrations</h3>
+                        <p>Creative artwork and vector designs</p>
+                    </div>
+                </div>
+
+                <!-- Photography Work -->
+                <div class="carousel-cell">
+                    <div class="work-card">
+                        <figure class="work-thumb">
+                            <picture>
+                                <source srcset="images/Photography.png" type="image/png">
+                                <img src="images/Photography.png" alt="Photography project">
+                            </picture>
+                            <figcaption>Photography</figcaption>
+                        </figure>
+                        <h3>Photography</h3>
+                        <p>Creative and conceptual photography</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filter buttons -->
+            <div class="filter-controls" data-aos="fade-up" data-aos-delay="300">
+                <!-- Buttons will be added by JavaScript -->
+            </div>
+
+          
+            <div class="gallery-grid" data-aos="fade-up" data-aos-delay="400">
+                <!-- Web Development Projects -->
+                <a href="images/Calculator.png" data-lightbox="portfolio" data-title="Calculator - Invoice Calculator Application" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/Calculator.png'); background-size: cover; background-position: center;"></div>
+                </a>
+                <a href="images/SlideShow.png" data-lightbox="portfolio" data-title="Image Slider - Interactive Slideshow" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/SlideShow.png'); background-size: cover; background-position: center;"></div>
+                </a>
+                <a href="images/Vavishka.png" data-lightbox="portfolio" data-title="Responsive Website Project" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/Vavishka.png'); background-size: cover; background-position: center;"></div>
+                </a>
+                <a href="images/Fish.png" data-lightbox="portfolio" data-title="E-commerce Platform" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/Fish.png'); background-size: cover; background-position: center;"></div>
+                </a>
+
+                <!-- UI/UX Design Projects -->
+                <a href="images/UIUX.png" data-lightbox="portfolio" data-title="Saadi Stationary - UI/UX Design" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/UIUX.png'); background-size: cover; background-position: center;"></div>
+                </a>
+                <a href="images/Resturant.png" data-lightbox="portfolio" data-title="Mobile App Wireframes" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/Resturant.png'); background-size: cover; background-position: center;"></div>
+                </a>
+                <a href="images/Wireframes.png" data-lightbox="portfolio" data-title="Interactive Prototype" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/Wireframes.png'); background-size: cover; background-position: center;"></div>
+                </a>
+                <a href="images/Resturanthifi.png" data-lightbox="portfolio" data-title="Design System Components" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/Resturanthifi.png'); background-size: cover; background-position: center;"></div>
+                </a>
+
+                <!-- Digital Art & Illustration -->
+                <a href="images/Illustrator.png" data-lightbox="portfolio" data-title="Digital Illustration - Vector Art" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/Illustrator.png'); background-size: cover; background-position: center;"></div>
+                </a>
+                <a href="images/4.png" data-lightbox="portfolio" data-title="Character Design" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/4.png'); background-size: cover; background-position: center;"></div>
+                </a>
+                <a href="images/1.png" data-lightbox="portfolio" data-title="Logo Design" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/1.png'); background-size: cover; background-position: center;"></div>
+                </a>
+                <a href="images/2.png" data-lightbox="portfolio" data-title="Brand Identity" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/2.png'); background-size: cover; background-position: center;"></div>
+                </a>
+
+                <!-- Photography Projects -->
+                <a href="images/Photography.png" data-lightbox="portfolio" data-title="Reflection Photography - Conceptual Art" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/Photography.png'); background-size: cover; background-position: center;"></div>
+                </a>
+                <!-- Nature photography -->
+                <a href="images/Revise.png" data-lightbox="portfolio" data-title="Portrait Series - Studio Photography" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/Revise.png'); background-size: cover; background-position: center;"></div>
+                </a>
+                <a href="images/Box.png" data-lightbox="portfolio" data-title="Nature Photography" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/Box.png'); background-size: cover; background-position: center;"></div>
+                </a>
+
+                <!-- Street photography -->
+                <a href="images/Dream.png" data-lightbox="portfolio" data-title="Street Photography" class="gallery-item">
+                    <div class="gallery-placeholder" style="background-image: url('images/Dream.png'); background-size: cover; background-position: center;"></div>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Call to Action Section - ONE ELEMENT requirement -->
+    <section class="call-to-action">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Like What You See?</h2>
+                <p>Let's discuss your next project and bring your ideas to life!</p>
+                <p>Portfolio pieces: <span class="counter" data-target="16">0</span>+</p>
+                <!-- call-to-action button -->
+                <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <p>&copy; 2025 Farnaz Gholami. All rights reserved.</p>
+            <div class="footer-nav">
+                <a href="index.html">Home</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+    <script src="JS/portfolio.js"></script>
+</body>
+</html>
